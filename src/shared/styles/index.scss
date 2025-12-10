@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --p-primary-50: #F5F0FC;
+  --p-primary-100: #E9DCF8;
+  --p-primary-200: #D3B9F1;
+  --p-primary-300: #BD96EA;
+  --p-primary-400: #A773E3;
+  --p-primary-500: #A571EC;
+  --p-primary-600: #8B4DD9;
+  --p-primary-700: #6B3AA6;
+  --p-primary-800: #4B2873;
+  --p-primary-900: #2B1640;
+  
+  --p-secondary-50: #FFF9E6;
+  --p-secondary-100: #FFF2CC;
+  --p-secondary-200: #FFE599;
+  --p-secondary-300: #FFD866;
+  --p-secondary-400: #FFCB33;
+  --p-secondary-500: #FFC100;
+  --p-secondary-600: #CC9A00;
+  --p-secondary-700: #997300;
+  --p-secondary-800: #664D00;
+  --p-secondary-900: #332600;
+}
+
+body {
+  @apply bg-black text-white;
+  min-height: 100vh;
+  font-family: 'Comic Relief', sans-serif;
+}
+
+.dark-mode {
+  color-scheme: dark;
+}
